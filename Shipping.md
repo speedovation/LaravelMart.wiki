@@ -23,8 +23,7 @@ Please enable all of the Shipping Methods you wish to make available to your cus
  * None
 * Cost		
 * Handling Fee		
-	
-Method available for country
+* Method available for country
 
 ### Free Shipping
 * Enable Free Shipping
