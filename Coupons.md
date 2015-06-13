@@ -1,5 +1,6 @@
 Coupons:  Code, type, Date, Product, Usage, Club, Shipping, Orders price, Categories, Payment type
 
+***
 
 Coupon Code
 
@@ -7,38 +8,40 @@ Coupon Type
 
 Coupon Amount
 
-Date From
+Date From  
 yyyy-mm-dd
 
-Date To
+
+
+Date To  
 yyyy-mm-dd
 
-Usage Limit
+Usage Limit  
 Times used: 0
 
-Individual Use
+Individual Use  
 Prevent other coupons from being used while this one is applied to the Cart.
 
-Free shipping
+Free shipping  
 Show the Free Shipping method on the Checkout with this enabled.
 
-Order total min
+Order total min  
 Set the required minimum subtotal for this coupon to be valid on an order.
 
-Order total max
+Order total max  
 Set the required maximum subtotal for this coupon to be valid on an order.
 
-Include Products
+Include Products  
 Control which products this coupon can apply to.
 
-Exclude Products
+Exclude Products  
 Control which products this coupon cannot be applied to.
 
-Include Categories
+Include Categories  
 Control which product categories this coupon can apply to.
 
-Exclude Categories
+Exclude Categories  
 Control which product categories this coupon cannot be applied to.
 
-Payment Methods
+Payment Methods  
 Control which payment methods are allowed for this coupon to be effective.
