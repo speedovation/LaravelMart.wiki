@@ -1,4 +1,6 @@
 ## Tax Options
+
+_**More study required here**_
 		
 * Calculate Taxes : Only turn this off if you are exclusively selling non-taxable items.
 * Apply Taxes After Coupon : This will have no effect if Calculate Taxes is turned off.
