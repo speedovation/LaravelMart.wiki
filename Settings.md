@@ -64,3 +64,20 @@ Maintenance mode
 * Google Analytics ID : Log into your Google Analytics account to find your ID. e.g. UA-XXXXXXX-X
 * Enable eCommerce Tracking : Learn how to enable eCommerce tracking for your Google Analytics account.
 
+***
+
+##Catalog Options
+
+* Catalog product buttons show		
+ * Add to Cart
+ * View Product
+ * No Button
+* Sort products in catalog by		
+ * Creation Date
+ * Product Title
+ * Product Post Order
+* Catalog sort direction		
+ * Ascending
+ * Descending
+* Catalog products per row : Default = 3
+* Catalog products per page
