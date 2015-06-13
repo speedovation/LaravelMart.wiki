@@ -81,3 +81,14 @@ Maintenance mode
  * Descending
 * Catalog products per row : Default = 3
 * Catalog products per page
+
+***
+
+## Pricing Options
+
+* Show prices with tax : This controls the display of the product price in cart and checkout page.
+* Currency display : This controls the display of the currency symbol and currency code.
+* Thousand separator : This sets the thousand separator of displayed prices.
+* Decimal separator : This sets the decimal separator of displayed prices.
+* Number of decimals : This sets the number of decimal points shown in displayed prices.
+
