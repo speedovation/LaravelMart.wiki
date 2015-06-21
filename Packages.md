@@ -1,11 +1,15 @@
 ## Dependency packages
 
-Roles and Permissions : https://github.com/Zizaco/entrust
+###Frontend
+[Inventive - Responsive framework](http://github.com/speedovation/Inventive ) a simple, uncluttered, and powerful mobile first front-end framework for faster and easier web development.
 
+### PHP
+Roles and Permissions : https://github.com/Zizaco/entrust  
 Shopping Cart: https://github.com/Crinsane/LaravelShoppingcart
 
-
-## More References
+  
+  
+## May be we will use just for references
 
 * http://almsaeedstudio.com/preview/
 * http://www.dropzonejs.com/
