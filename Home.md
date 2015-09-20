@@ -1,1 +1,8 @@
 Welcome to the LaravelMart wiki!
+
+##TODO
+* Grid remove right padding on last child
+* Remove Arial font, bg color from input,button
+* Remove default button sets 
+* Use Buttons bower package
+
