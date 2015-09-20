@@ -5,4 +5,5 @@ Welcome to the LaravelMart wiki!
 * Remove Arial font, bg color from input,button
 * Remove default button sets 
 * Use Buttons bower package
+* text-right add padding-right:0
 
