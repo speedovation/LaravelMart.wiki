@@ -6,4 +6,5 @@ Welcome to the LaravelMart wiki!
 * Remove default button sets 
 * Use Buttons bower package
 * text-right add padding-right:0
+* Move helpers almost last for more priority over other elements
 
