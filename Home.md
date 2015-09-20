@@ -7,4 +7,4 @@ Welcome to the LaravelMart wiki!
 * Use Buttons bower package
 * text-right add padding-right:0
 * Move helpers almost last for more priority over other elements
-
+* margin: 0.2rem 0; in .input,.textarea 
